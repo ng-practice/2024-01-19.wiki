@@ -254,15 +254,7 @@ bootstrapApplication(AppComponent, {
 
 ## Load todos from API
 
-- Download your Demo-API from GitHub
-  ```bash
-  // in another directory than your Angular project
-  git clone https://github.com/ng-practice/todos-api.git
-  cd todos-api/
-  npm install
-  ```
-- Open a 2nd terminal
-- Switch to the directory where todos-api lives
+- Switch to the directory `server/`
 - Run `npm start`
 - Open `todos.service.ts`
 - Implement the method `query` that loads all todos from the API (_URL: http://localhost:3000/todos_)
