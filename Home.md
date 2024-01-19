@@ -24,7 +24,7 @@
 ## Create your 1st component
 
 - Open your terminal
-- Execute `ng generate component todo-checker`
+- Execute `npm run ng generate component todo/todo-checker`
 - ☝️ Recognize that the `app.module.ts` was updated too and that the `TodoCheckerComponent` has been registered.
 - Open `src/app/todo/todo-checker.component.html` and paste the following template
   ```html
