@@ -237,23 +237,19 @@ export class TodosModule {}
 
 ## Set up Http
 
-- open `todos.module.ts`
-- register `HttpClientModule`
+- open `main.ts`
+- use`provideHttpClient`
 
 ### Hints
 
 ```ts
-import { HttpClientModule } from '@angular/common/http';
+import { provideHttpClient } from '@angular/common/http';
+
 // ...
 
-@NgModule({
- imports: [
-   CommonModule, 
-   HttpClientModule
- ],
- //...
-})
-export class TodosModule {}
+bootstrapApplication(AppComponent, {
+  providers: [provideHttpClient()],
+}).catch(err => console.error(err));
 ```
 
 ## Load todos from API
