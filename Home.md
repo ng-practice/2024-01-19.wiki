@@ -122,6 +122,10 @@ this.toggle.emit(/* ... */);
 ```
 
 ```typescript
+// NgFo needs to be imported by AppComponent
+  imports: [NgFor, TodoCheckerComponent],
+// ...
+
 todos = [/* ... */]
 
 // ...
